@@ -1,0 +1,35 @@
+# Core ML Libraries
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+accelerate>=0.20.0
+
+# NLP & Evaluation
+nltk>=3.8
+spacy>=3.5.0
+rouge-score>=0.1.2
+bert-score>=0.3.13
+
+# Emotion Analysis
+nrclex>=3.0.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Utilities
+tqdm>=4.65.0
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+tensorboard>=2.13.0
+
+# Optional: LLM Evaluation
+# openai>=0.27.0
+# anthropic>=0.3.0
